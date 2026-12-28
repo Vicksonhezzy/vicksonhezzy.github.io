@@ -14,24 +14,30 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="styles.css">
+<script>/* Apply a saved theme before the page paints. */ try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t } catch {}</script>
+<script src="script.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
-<div class="top">
-  <header class="band nav">
-    <a class="name" href="#top" id="top">Victor Ugwudike</a>
+<header class="band nav">
+    <a class="name" href="#top">Victor Ugwudike</a>
     <nav aria-label="Main">
       <a href="#work">Work</a>
       <a href="#experience">Experience</a>
       <a href="#skills">Skills</a>
       <a href="#contact">Contact</a>
     </nav>
+    <button class="mode" type="button" aria-label="Switch theme">
+      <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M19.1 4.9l-1.8 1.8M6.7 17.3l-1.8 1.8"/></svg>
+      <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>
+    </button>
   </header>
 
+<div class="top">
   <section class="band hero">
     <div class="intro">
-      <h1>I build the apps that businesses run their day on.</h1>
+      <h1><span class="w" style="--i:0"><span>I</span></span> <span class="w" style="--i:1"><span>build</span></span> <span class="w" style="--i:2"><span>the</span></span> <span class="w" style="--i:3"><span>apps</span></span> <span class="w" style="--i:4"><span>that</span></span> <span class="w" style="--i:5"><span>businesses</span></span> <span class="w" style="--i:6"><span>run</span></span> <span class="w" style="--i:7"><span>their</span></span> <span class="w" style="--i:8"><span>day</span></span> <span class="w" style="--i:9"><span>on.</span></span></h1>
       <p>I’m a software engineer in Lagos with 5+ years of experience across mobile, web and AI-enabled products. I work mostly in Flutter, React and Node.js, and I’ve led the team as well as written the code.</p>
       <p class="actions">
         <a class="btn" href="#work">See my work</a>
@@ -39,9 +45,15 @@
       </p>
     </div>
     <div class="portrait">
+      <div class="float" aria-hidden="true"><img src="images/hub-dashboard.webp" width="560" height="1195" alt=""><img src="images/snaarp-inbox.webp" width="600" height="953" alt=""></div>
       <img src="images/victor.webp" width="900" height="1052" alt="Victor smiling, in glasses and a striped shirt, with a backpack over one shoulder" fetchpriority="high">
     </div>
   </section>
+</div>
+
+<div class="strip" aria-hidden="true">
+  <ul><li>Flutter</li><li>React</li><li>Node.js</li><li>TypeScript</li><li>Python</li><li>PostgreSQL</li><li>AWS</li><li>Docker</li><li>LLM integration</li><li>Firebase</li></ul>
+  <ul><li>Flutter</li><li>React</li><li>Node.js</li><li>TypeScript</li><li>Python</li><li>PostgreSQL</li><li>AWS</li><li>Docker</li><li>LLM integration</li><li>Firebase</li></ul>
 </div>
 
 <main id="main">
@@ -63,7 +75,7 @@
       <p><a class="more" href="https://businesshub.vhicasar.com" target="_blank" rel="noopener">Visit Vhicasar Hub AI</a></p>
     </div>
     <figure>
-      <div class="phones">
+      <div class="phones" data-p="enter">
         <img src="images/hub-dashboard.webp" width="560" height="1195" loading="lazy" alt="Hub AI mobile dashboard with revenue, orders, open chats and a revenue trend">
         <img src="images/hub-inbox.webp" width="560" height="1195" loading="lazy" alt="Hub AI mobile inbox listing customer conversations">
       </div>
@@ -78,7 +90,7 @@
       <p>I worked on the mobile app for Snaarp’s encrypted business email service. It keeps a busy inbox sorted, helps people write replies and warns them about suspicious messages.</p>
       <p><a class="more" href="https://play.google.com/store/apps/details?id=com.snaarp.app" target="_blank" rel="noopener">See it on Google Play</a></p>
     </div>
-    <div class="shots">
+    <div class="shots" data-p="enter">
       <figure><img src="images/snaarp-inbox.webp" width="600" height="953" loading="lazy" alt="Snaarp Mail inbox with messages sorted into promotions, updates and social"><figcaption>Sorted inbox</figcaption></figure>
       <figure><img src="images/snaarp-drafting.webp" width="600" height="953" loading="lazy" alt="Snaarp Mail writing an email from a short prompt"><figcaption>AI drafting</figcaption></figure>
       <figure><img src="images/snaarp-security.webp" width="600" height="953" loading="lazy" alt="Snaarp Mail showing a spam safety alert above an email"><figcaption>Spam alerts</figcaption></figure>
@@ -91,14 +103,14 @@
       <p class="meta">Seven-Up Bottling Company, 2022 to 2024</p>
       <p>I visited production plants and talked to the people who would use the software, then built the mobile tools and connected them to the company’s MSSQL-based operational systems.</p>
     </div>
-    <div class="areas">
+    <div class="areas" data-p="enter">
       <p>Where the apps were used</p>
       <ul>
-        <li>Distributor ordering</li>
-        <li>Payments</li>
-        <li>Production workflows</li>
-        <li>Loading bay</li>
-        <li>Gate verification</li>
+        <li style="--i:0">Distributor ordering</li>
+        <li style="--i:1">Payments</li>
+        <li style="--i:2">Production workflows</li>
+        <li style="--i:3">Loading bay</li>
+        <li style="--i:4">Gate verification</li>
       </ul>
     </div>
   </article>
@@ -120,7 +132,7 @@
 
 <section class="tint band" id="experience">
   <h2>Experience</h2>
-  <ol class="jobs">
+  <ol class="jobs" data-p="along">
     <li>
       <p class="when">2026 to present</p>
       <div><h3>Vhicasar</h3><p class="role">Senior Full-Stack / AI Application Developer</p></div>
@@ -169,7 +181,7 @@
 
 </main>
 
-<footer class="band" id="contact">
+<footer class="band" id="contact" data-p="end">
   <h2>Have a role or a project in mind?</h2>
   <p>I’m based in Lagos, Nigeria, and open to remote work with teams anywhere in the world.</p>
   <p><a class="mail" href="mailto:vicksonhezzy@gmail.com">vicksonhezzy@gmail.com</a></p>
